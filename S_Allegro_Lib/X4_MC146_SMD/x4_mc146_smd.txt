@@ -1,0 +1,13 @@
+(DEVICE FILE: x4_mc146_smd)
+
+PACKAGE x4_mc146_smd
+CLASS IC
+PINCOUNT 4
+
+PINORDER x4_mc146_smd  1 2 3 4
+
+PINSWAP x4_mc146_smd  1 2 3 4
+
+FUNCTION x4_mc146_smd x4_mc146_smd  1 2 3 4
+
+END

@@ -1,0 +1,39 @@
+\t (00:03:59) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:03:59)     Journal start - Fri Mar 31 21:45:20 2023
+\t (00:03:59)         Host=JUPITER User=zhulei Pid=21372 CPUs=6
+\t (00:03:59) CmdLine= C:\Cadence\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:03:59) 
+\d (00:03:59) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/C1210/c1210.dra
+\i (00:04:00) generaledit 
+\i (00:04:04) pick grid -140.9949 324.8592
+\t (00:04:04) last pick:  -100.0000 300.0000
+\i (00:04:07) step pkg map 
+\i (00:04:10) setwindow form.pkgmap3d
+\i (00:04:10) FORM pkgmap3d stplist C1210.STEP 
+\i (00:04:12) FORM pkgmap3d overlay YES 
+\i (00:04:13) FORM pkgmap3d hide_board YES 
+\i (00:04:14) FORM pkgmap3d save_current  
+\i (00:04:16) FORM pkgmap3d done  
+\i (00:04:16) setwindow pcb
+\i (00:04:16) generaledit 
+\i (00:04:21) create device 
+\i (00:04:22) setwindow form.crdevice
+\i (00:04:22) FORM crdevice done  
+\t (00:04:22) Device file "c1210.txt" created.
+
+\i (00:04:22) setwindow pcb
+\i (00:04:22) generaledit 
+\i (00:05:11) save_as 
+\i (00:05:13) fillin "c1210.dra"
+\t (00:05:14) Symbol 'c1210.psm' created.
+\i (00:05:14) generaledit 
+\i (00:06:03) create symbol 
+\i (00:06:05) fillin "c1210.psm"
+\t (00:06:05) Creating package symbol 'D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/C1210/c1210.psm'.
+\t (00:06:05) Starting Create symbol...
+\i (00:06:06) generaledit 
+\i (00:08:14) open 
+\i (00:08:20) fillin "D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\R1206\r1206.dra"
+\t (00:08:20) Opening existing design...
+\i (00:08:20) trapsize 214
+\t (00:08:20)     Journal end - Fri Mar 31 21:49:41 2023

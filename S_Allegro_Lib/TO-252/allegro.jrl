@@ -1,0 +1,19 @@
+\t (00:00:01) allegro 16.6-2015 S066 (v16-6-112FJ) Windows 32
+\t (00:00:01)     Journal start - Tue Jun 18 14:09:51 2019
+\t (00:00:01)         Host=WUXIAOCHUAN-PC User=wuxiaochuan Pid=8124 CPUs=4
+\t (00:00:01) CmdLine= C:\Cadence\Cadence\Cadence_SPB_16.6-2015\tools\pcb\bin\allegro.exe C:\Cadence\S_LIB\S_Allegro_Lib\TO-252\TO-252.dra
+\t (00:00:01) 
+\t (00:00:02) Opening existing design...
+\d (00:00:02) Design opened: C:/Cadence/S_LIB/S_Allegro_Lib/TO-252/TO-252.dra
+\i (00:00:02) trapsize 928
+\i (00:00:02) trapsize 912
+\i (00:00:02) trapsize 931
+\i (00:00:03) trapsize 822
+\i (00:00:03) trapsize 822
+\i (00:00:08) show element 
+\i (00:00:13) pick grid 538.40 175.98
+\t (00:00:13) last pick:  500.00 200.00
+\i (00:00:14) exit 
+\e (00:00:14) Do you want to save the changes you made to TO-252.dra?
+\i (00:00:15) fillin no 
+\t (00:00:15)     Journal end - Tue Jun 18 14:10:06 2019

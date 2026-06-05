@@ -1,0 +1,57 @@
+\t (00:00:05) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:05)     Journal start - Tue Apr 07 10:07:10 2026
+\t (00:00:05)         Host=DESKTOP-0J32Q43 User=HJKJ-zl Pid=26072 CPUs=16
+\t (00:00:05) CmdLine= d:\cadence\cadence\cadence_spb_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CON_PZ127_1X2P\CON_PZ127_1X2P.dra
+\t (00:00:05) 
+\t (00:00:08) Opening existing design...
+\d (00:00:08) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CON_PZ127_1X2P/CON_PZ127_1X2P.dra
+\i (00:00:08) trapsize 300
+\i (00:00:08) trapsize 295
+\i (00:00:08) trapsize 301
+\i (00:00:08) trapsize 356
+\i (00:00:08) trapsize 358
+\i (00:01:05) show measure 
+\i (00:01:05) pick grid -0.6409 -0.1080
+\t (00:01:05) last pick:  -0.6000 -0.1000
+\i (00:01:07) pick grid 0.7135 0.0640
+\t (00:01:07) last pick:  0.7000 0.1000
+\i (00:01:08) setwindow text
+\i (00:01:08) close 
+\i (00:01:10) setwindow pcb
+\i (00:01:10) show element 
+\i (00:01:11) pick grid -0.5764 0.0353
+\t (00:01:11) last pick:  -0.6000 0.0000
+\i (00:01:11) setwindow text
+\i (00:01:11) close 
+\i (00:01:12) setwindow text
+\i (00:01:12) close 
+\i (00:01:13) setwindow pcb
+\i (00:01:13) show element 
+\i (00:01:14) setwindow form.find
+\i (00:01:14) FORM find all_off  
+\i (00:01:15) setwindow text
+\i (00:01:15) close 
+\i (00:01:16) setwindow form.find
+\i (00:01:16) FORM find pins YES 
+\i (00:01:17) setwindow pcb
+\i (00:01:17) pick grid 0.6705 0.0281
+\t (00:01:17) last pick:  0.7000 0.0000
+\i (00:01:18) setwindow text
+\i (00:01:18) close 
+\i (00:01:19) setwindow pcb
+\i (00:01:19) prepopup 3.1285 0.9741
+\i (00:01:19) done 
+\i (00:01:20) show element 
+\i (00:01:21) setwindow form.find
+\i (00:01:21) FORM find all_off  
+\i (00:01:22) FORM find pins YES 
+\i (00:01:23) setwindow pcb
+\i (00:01:23) pick grid -0.7914 0.0640
+\t (00:01:23) last pick:  -0.8000 0.1000
+\i (00:01:26) setwindow text
+\i (00:01:26) close 
+\i (00:01:26) setwindow pcb
+\i (00:01:26) exit 
+\e (00:01:26) Do you want to save the changes you made to CON_PZ127_1X2P.dra?
+\i (00:01:27) fillin no 
+\t (00:01:28)     Journal end - Tue Apr 07 10:08:33 2026

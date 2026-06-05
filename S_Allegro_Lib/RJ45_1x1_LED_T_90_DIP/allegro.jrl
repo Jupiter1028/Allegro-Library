@@ -1,0 +1,26 @@
+\t (00:00:00) allegro 16.6-2015 S066 (v16-6-112FJ) Windows 32
+\t (00:00:00)     Journal start - Wed Mar 20 12:28:43 2019
+\t (00:00:00)         Host=WUXIAOCHUAN-PC User=wuxiaochuan Pid=2984 CPUs=4
+\t (00:00:00) CmdLine= C:\Cadence\Cadence\Cadence_SPB_16.6-2015\tools\pcb\bin\allegro.exe C:\Cadence\S_LIB\S_Allegro_Lib\RJ45_1x1_LED_T_90_DIP\RJ45_1x1_LED_T_90_DIP.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\d (00:00:00) Design opened: C:/Cadence/S_LIB/S_Allegro_Lib/RJ45_1x1_LED_T_90_DIP/RJ45_1x1_LED_T_90_DIP.dra
+\i (00:00:00) trapsize 2747
+\i (00:00:00) trapsize 2698
+\i (00:00:00) trapsize 2756
+\i (00:00:00) trapsize 2434
+\i (00:00:00) trapsize 3201
+\i (00:00:02) zoom in 1 
+\i (00:00:02) setwindow pcb
+\i (00:00:02) zoom in -11.5493 -3.2677
+\i (00:00:02) trapsize 1601
+\i (00:00:06) zoom in 1 
+\i (00:00:06) setwindow pcb
+\i (00:00:06) zoom in -8.2202 -2.9155
+\i (00:00:06) trapsize 800
+\i (00:00:09) zoom out 1 
+\i (00:00:09) setwindow pcb
+\i (00:00:09) zoom out -8.2202 -2.9155
+\i (00:00:09) trapsize 1601
+\i (01:36:19) exit 
+\t (01:36:19)     Journal end - Wed Mar 20 14:05:02 2019

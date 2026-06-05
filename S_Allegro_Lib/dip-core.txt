@@ -1,0 +1,13 @@
+(DEVICE FILE: dip-core)
+
+PACKAGE dip-core
+CLASS IC
+PINCOUNT 4
+
+PINORDER dip-core  1 2 3 4
+
+PINSWAP dip-core  1 2 3 4
+
+FUNCTION dip-core dip-core  1 2 3 4
+
+END

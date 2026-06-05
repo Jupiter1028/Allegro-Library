@@ -1,0 +1,11 @@
+(DEVICE FILE: hole_unplated_0d37)
+
+PACKAGE hole_unplated_0d37
+CLASS IC
+PINCOUNT 1
+
+PINORDER hole_unplated_0d37  1
+
+FUNCTION hole_unplated_0d37 hole_unplated_0d37  1
+
+END

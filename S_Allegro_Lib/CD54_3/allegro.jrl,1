@@ -1,0 +1,129 @@
+\t (00:00:01) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:01)     Journal start - Sat Jan 03 18:04:17 2026
+\t (00:00:01)         Host=JUPITER User=zhulei Pid=19852 CPUs=6
+\t (00:00:01) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CD54_3\CD54_CIECLE_3.dra
+\t (00:00:01) 
+\t (00:00:04) Opening existing design...
+\d (00:00:04) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CD54_3/CD54_CIECLE_3.dra
+\i (00:00:05) trapsize 420
+\i (00:00:05) trapsize 413
+\i (00:00:05) trapsize 422
+\i (00:00:05) trapsize 496
+\i (00:00:05) trapsize 496
+\i (00:00:23) create symbol 
+\i (00:00:25) fillin "CD54_CIECLE_3.ssm"
+\t (00:00:25) Creating shape symbol 'D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CD54_3/CD54_CIECLE_3.ssm'.
+\t (00:00:25) Starting Create symbol...
+\i (00:13:24) exit 
+\e (00:13:24) Do you want to save the changes you made to CD54_CIECLE_3.dra?
+\i (00:13:26) fillin no 
+\t (00:13:27)     Journal end - Sat Jan 03 18:17:43 2026
+ detected.
+\t (00:00:21) Select element(s) to move.
+\i (00:00:22) setwindow form.find
+\i (00:00:22) FORM find all_off  
+\i (00:00:23) FORM find symbols YES 
+\i (00:00:24) FORM find symbols NO 
+\i (00:00:24) FORM find pins YES 
+\i (00:00:25) setwindow pcb
+\i (00:00:25) pick grid -4.3979 -0.0060
+\t (00:00:25) last pick:  -4.4000 -0.0100
+\t (00:00:25) last pick:  -3.8000 0.2500
+\t (00:00:25) Pick new location for the element(s).
+\i (00:00:27) pick grid -2.4716 0.2521
+\t (00:00:27) last pick:  -2.4700 0.2500
+\i (00:00:27) pick grid 1.6987 0.8479
+\t (00:00:27) last pick:  1.7000 0.8500
+\t (00:00:27) last pick:  0.9000 0.2500
+\t (00:00:27) Pick new location for the element(s).
+\i (00:00:28) iangle 90 
+\t (00:00:28) last pick:  9.0000 0.0000
+\i (00:00:28) iangle 90 
+\t (00:00:28) last pick:  9.0000 0.0000
+\t (00:00:28) Element is already set to this angle.
+\i (00:00:29) iangle 90 
+\t (00:00:29) last pick:  9.0000 0.0000
+\t (00:00:29) Element is already set to this angle.
+\i (00:00:30) prepopup 7.3583 2.4564
+\i (00:00:31) oops 
+\t (00:00:31) last pick:  9.0000 0.0000
+\i (00:00:32) prepopup 6.6632 2.2578
+\i (00:00:43) cancel 
+\i (00:06:22) replace padstack 
+\i (00:06:25) pick grid -2.4517 1.0862
+\t (00:06:25) last pick:  -2.4500 1.0900
+\i (00:06:28) delete 
+\i (00:06:29) pick grid 1.3809 3.2905
+\t (00:06:29) last pick:  1.3800 3.2900
+\t (00:06:29) Shape "Package Geometry/Place_Bound_Top"
+\i (00:06:30) pick grid dbl 1.3809 3.2905
+\t (00:06:30) last pick:  1.3800 3.2900
+\i (00:06:30) pick grid 1.5199 1.5429
+\t (00:06:30) last pick:  1.5200 1.5400
+\i (00:06:31) pick grid dbl 1.5199 1.5429
+\t (00:06:31) last pick:  1.5200 1.5400
+\i (00:06:32) setwindow form.find
+\i (00:06:32) FORM find pins YES 
+\i (00:06:47) setwindow pcb
+\i (00:06:47) pick grid -1.9553 0.6096
+\t (00:06:47) last pick:  -1.9600 0.6100
+\t (00:06:47) Pin "Cd54_1_3, 2"
+\i (00:06:51) replace padstack 
+\i (00:06:52) prepopup 4.3001 5.5742
+\i (00:06:53) cancel 
+\i (00:06:54) undo 
+\i (00:06:54) trapsize 993
+\i (00:06:55) undo 
+\i (00:06:55) trapsize 993
+\i (00:06:58) replace padstack 
+\i (00:06:59) pick grid -1.6971 1.3046
+\t (00:06:59) last pick:  -1.7000 1.3000
+\i (00:07:00) setwindow form.mini
+\i (00:07:00) FORM mini newname_browse  
+\t (00:07:04) No valid name selected.
+\i (00:07:09) fillin "menu_cancel"
+\i (00:08:56) FORM mini newname_browse  
+\t (00:09:02) No valid name selected.
+\i (00:09:03) fillin "Cd54_3"
+\i (00:09:05) FORM mini replace  
+\i (00:09:06) setwindow pcb
+\i (00:09:06) pick grid 1.4008 1.0068
+\t (00:09:06) last pick:  1.4000 1.0100
+\i (00:09:08) setwindow form.mini
+\i (00:09:08) FORM mini newname_browse  
+\t (00:09:12) No valid name selected.
+\i (00:09:15) fillin "Cd54_2"
+\i (00:09:16) FORM mini replace  
+\i (00:09:19) setwindow pcb
+\i (00:09:19) move 
+\t (00:09:19) Performing DRC...
+\t (00:09:19) DRC done; 1 errors detected.
+\t (00:09:20) Select element(s) to move.
+\i (00:09:20) pick grid 2.0760 1.3841
+\t (00:09:20) last pick:  2.0800 1.3800
+\i (00:09:22) setwindow form.find
+\i (00:09:22) FORM find all_off  
+\i (00:09:22) FORM find pins YES 
+\i (00:09:23) setwindow pcb
+\i (00:09:23) pick grid 1.4206 1.5231
+\t (00:09:23) last pick:  1.4200 1.5200
+\t (00:09:23) last pick:  0.9000 0.2500
+\t (00:09:23) Pick new location for the element(s).
+\i (00:09:23) iangle 90 
+\t (00:09:23) last pick:  9.0000 0.0000
+\i (00:09:24) iangle 90 
+\t (00:09:24) last pick:  9.0000 0.0000
+\t (00:09:24) Element is already set to this angle.
+\i (00:09:25) pick grid 8.0732 2.0791
+\t (00:09:25) last pick:  8.0700 2.0800
+\i (00:09:26) pick grid 6.7427 -0.8997
+\t (00:09:26) last pick:  6.7400 -0.9000
+\i (00:09:31) delete 
+\i (00:09:32) setwindow form.find
+\i (00:09:32) FORM find all_off  
+\i (00:09:35) setwindow pcb
+\i (00:09:35) exit 
+\e (00:09:35) Do you want to save the changes you made to CD54_3.dra?
+\i (00:09:37) fillin yes 
+\t (00:09:37) Symbol 'cd54_3.psm' created.
+\t (00:09:38)     Journal end - Sat Jan 03 18:08:16 2026

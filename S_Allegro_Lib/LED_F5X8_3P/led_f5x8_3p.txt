@@ -1,0 +1,13 @@
+(DEVICE FILE: led_f5x8_3p)
+
+PACKAGE led_f5x8_3p
+CLASS DISCRETE
+PINCOUNT 3
+
+PINORDER led_f5x8_3p  1 2 3
+
+PINSWAP led_f5x8_3p  1 2 3
+
+FUNCTION led_f5x8_3p led_f5x8_3p  1 2 3
+
+END

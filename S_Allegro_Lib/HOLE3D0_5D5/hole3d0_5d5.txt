@@ -1,0 +1,11 @@
+(DEVICE FILE: hole3d0_5d5)
+
+PACKAGE hole3d0_5d5
+CLASS IC
+PINCOUNT 1
+
+PINORDER hole3d0_5d5  1
+
+FUNCTION hole3d0_5d5 hole3d0_5d5  1
+
+END

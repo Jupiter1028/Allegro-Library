@@ -1,0 +1,11 @@
+\t (00:00:31) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:31)     Journal start - Sat Jan 18 15:57:19 2025
+\t (00:00:31)         Host=JUPITER User=zhulei Pid=16280 CPUs=6
+\t (00:00:31) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:31) 
+\d (00:00:31) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/SW_TC_1102N_C_C_B_DIP/SW_TC_1102N_C_C_B_DIP.dra
+\i (00:00:31) generaledit 
+\i (00:13:40) pick grid 10.3860 -0.9077
+\t (00:13:40) last pick:  10.3886 -0.9144
+\i (00:13:42) exit 
+\t (00:13:42)     Journal end - Sat Jan 18 16:10:30 2025

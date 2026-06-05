@@ -1,0 +1,22 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Sat Apr 01 19:56:38 2023
+\t (00:00:00)         Host=JUPITER User=zhulei Pid=3864 CPUs=6
+\t (00:00:00) CmdLine= C:\Cadence\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:00) 
+   (00:00:03) Loading skillExt.cxt 
+   (00:00:03) Loading axlcore.cxt 
+\t (00:00:04) Starting new design...
+\i (00:00:05) trapsize 641
+\i (00:00:05) trapsize 629
+\i (00:00:05) trapsize 643
+\i (00:00:05) trapsize 1069
+\i (00:00:07) placementedit 
+\i (00:00:09) open 
+\i (00:00:19) fillin "D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\con_1x3p_2d54_180_dip\con_1x3p_2d54_180_dip.dra"
+\t (00:00:19) Opening existing design...
+\i (00:00:20) trapsize 4134
+\i (00:00:20) trapsize 4047
+\i (00:00:20) trapsize 4134
+\i (00:00:20) trapsize 4845
+\i (00:00:21) trapsize 8496
+\t (00:00:21)     Journal end - Sat Apr 01 19:56:58 2023

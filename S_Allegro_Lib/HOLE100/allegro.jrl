@@ -1,0 +1,26 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Mon Mar 23 10:34:18 2026
+\t (00:00:00)         Host=DESKTOP-0J32Q43 User=HJKJ-zl Pid=40436 CPUs=16
+\t (00:00:00) CmdLine= d:\cadence\cadence\cadence_spb_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\HOLE100\hole100.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\d (00:00:00) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/HOLE100/hole100.dra
+\i (00:00:01) trapsize 406
+\i (00:00:01) trapsize 398
+\i (00:00:01) trapsize 407
+\i (00:00:01) trapsize 481
+\i (00:00:01) trapsize 836
+\i (00:00:03) zoom in 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom in -72.77 -10.87
+\i (00:00:03) trapsize 418
+\i (00:00:03) zoom in 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom in -194.90 -10.87
+\i (00:00:03) trapsize 209
+\i (00:00:03) zoom out 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom out -132.99 -15.47
+\i (00:00:03) trapsize 418
+\i (00:00:04) exit 
+\t (00:00:05)     Journal end - Mon Mar 23 10:34:23 2026

@@ -1,0 +1,16 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Thu Sep 09 19:40:20 2021
+\t (00:00:00)         Host=RM-DZ021 User=Administrator Pid=9760 CPUs=12
+\t (00:00:00) CmdLine= D:\Candence\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:00) 
+\t (00:00:02) Starting new design...
+\i (00:00:03) trapsize 641
+\i (00:00:03) trapsize 629
+\i (00:00:03) trapsize 643
+\i (00:00:03) trapsize 1059
+\i (00:00:04) placementedit 
+\i (00:00:06) new 
+\e (00:00:06) Do you want to save the changes you made to unnamed.brd?
+\i (00:00:07) fillin no 
+\i (00:00:27) newdrawfillin "30P_TEST.brd" "Board"
+\t (00:00:27)     Journal end - Thu Sep 09 19:40:47 2021

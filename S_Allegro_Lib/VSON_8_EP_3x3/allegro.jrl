@@ -1,0 +1,24 @@
+\t (00:00:01) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:01)     Journal start - Sun Jan 19 22:07:38 2025
+\t (00:00:01)         Host=JUPITER User=zhulei Pid=18812 CPUs=6
+\t (00:00:01) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:01) 
+\t (00:00:02) Starting new design...
+\i (00:00:03) trapsize 641
+\i (00:00:03) trapsize 629
+\i (00:00:03) trapsize 643
+\i (00:00:04) trapsize 568
+\i (00:00:04) trapsize 1069
+\i (00:00:04) dehilight 
+\i (00:00:12) open 
+\e (00:00:13) Do you want to save the changes you made to unnamed.brd?
+\i (00:00:16) fillin no 
+\i (00:00:21) fillin "D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CON_FPC_8PIN_0D5_90_SMT\CON_FPC_8PIN_0D5_90_SMT.dra"
+\i (00:00:21) cd "D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CON_FPC_8PIN_0D5_90_SMT"
+\t (00:00:22) Opening existing design...
+\i (00:00:22) trapsize 623
+\i (00:00:22) trapsize 611
+\i (00:00:22) trapsize 623
+\i (00:00:23) trapsize 830
+\i (00:00:23) trapsize 839
+\t (00:00:23)     Journal end - Sun Jan 19 22:08:00 2025

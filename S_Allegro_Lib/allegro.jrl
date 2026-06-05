@@ -1,0 +1,14 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Thu Mar 12 18:18:52 2026
+\t (00:00:00)         Host=DESKTOP-0J32Q43 User=HJKJ-zl Pid=48668 CPUs=16
+\t (00:00:00) CmdLine= d:\cadence\cadence\cadence_spb_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\smd_1d7x1d7.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\d (00:00:00) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/smd_1d7x1d7.dra
+\i (00:00:01) trapsize 355
+\i (00:00:01) trapsize 349
+\i (00:00:01) trapsize 357
+\i (00:00:01) trapsize 422
+\i (00:00:01) trapsize 424
+\i (00:00:03) exit 
+\t (00:00:03)     Journal end - Thu Mar 12 18:18:55 2026

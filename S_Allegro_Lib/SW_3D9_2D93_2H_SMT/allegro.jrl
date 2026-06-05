@@ -1,0 +1,21 @@
+\t (00:00:05) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:05)     Journal start - Sat Jan 13 11:09:09 2024
+\t (00:00:05)         Host=DESKTOP-EFCLJ64 User=zhulei Pid=27048 CPUs=16
+\t (00:00:05) CmdLine= C:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\SW_3D9_2D93_2H_SMT\SW_3D9_2D93_2H_SMT.dra
+\t (00:00:05) 
+   (00:00:06) Loading skillExt.cxt 
+   (00:00:06) Loading axlcore.cxt 
+\t (00:00:07) Opening existing design...
+\d (00:00:07) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/SW_3D9_2D93_2H_SMT/SW_3D9_2D93_2H_SMT.dra
+\i (00:00:07) trapsize 366
+\i (00:00:08) trapsize 359
+\i (00:00:08) trapsize 367
+\i (00:00:08) trapsize 433
+\i (00:00:08) trapsize 433
+\t (00:00:12) **********************************************************************************************************************
+\t (00:00:12) ["EDA365 Skill"] has expired, if you need the version, please regist it again.
+\t (00:00:12) **********************************************************************************************************************
+\t (00:00:12) >>EDA365 Skill Menu Loaded!
+\t (00:00:12) >>EDA365 Skill Loaded Successfully!
+\i (00:00:46) exit 
+\t (00:00:46)     Journal end - Sat Jan 13 11:09:51 2024

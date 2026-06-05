@@ -1,0 +1,14 @@
+\t (00:00:06) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:06)     Journal start - Sun Jan 04 09:25:43 2026
+\t (00:00:06)         Host=DESKTOP-EFCLJ64 User=zhulei Pid=54620 CPUs=16
+\t (00:00:06) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CD54_3\CD54_CIECLE_2.dra
+\t (00:00:06) 
+\t (00:00:07) Opening existing design...
+\d (00:00:07) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CD54_3/CD54_CIECLE_2.dra
+\i (00:00:08) trapsize 420
+\i (00:00:08) trapsize 413
+\i (00:00:08) trapsize 422
+\i (00:00:08) trapsize 504
+\i (00:00:08) trapsize 504
+\i (00:29:54) exit 
+\t (00:29:55)     Journal end - Sun Jan 04 09:55:32 2026

@@ -1,0 +1,17 @@
+\t (00:00:02) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:02)     Journal start - Fri Oct 23 18:27:41 2020
+\t (00:00:02)         Host=MINGXIN-PC User=mingxin Pid=8100 CPUs=4
+\t (00:00:02) CmdLine= D:\Cadence\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\S_LIB\S_LIB\S_Allegro_Lib\CONJ_2x9P_2D0_180_DIP_F\CONJ_2X9P_2D0_180_DIP_F.dra
+\t (00:00:02) 
+\t (00:00:05) Opening existing design...
+\d (00:00:05) Design opened: D:/S_LIB/S_LIB/S_Allegro_Lib/CONJ_2x9P_2D0_180_DIP_F/CONJ_2X9P_2D0_180_DIP_F.dra
+\i (00:00:05) trapsize 453
+\i (00:00:05) trapsize 445
+\i (00:00:05) trapsize 454
+\i (00:00:06) trapsize 454
+\i (00:00:07) etchedit 
+\i (00:00:44) show element 
+\i (00:00:53) exit 
+\e (00:00:53) Do you want to save the changes you made to CONJ_2X9P_2D0_180_DIP_F.dra?
+\i (00:00:54) fillin no 
+\t (00:00:55)     Journal end - Fri Oct 23 18:28:34 2020

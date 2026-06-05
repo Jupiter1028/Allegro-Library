@@ -1,0 +1,13 @@
+(DEVICE FILE: usb2_0_4p_dip_mainsuper)
+
+PACKAGE usb2_0_4p_dip_mainsuper
+CLASS IC
+PINCOUNT 7
+
+PINORDER usb2_0_4p_dip_mainsuper  1 2 3 4 5 6 7
+
+PINSWAP usb2_0_4p_dip_mainsuper  1 2 3 4 5 6 7
+
+FUNCTION usb2_0_4p_dip_mainsuper usb2_0_4p_dip_mainsuper  1 2 3 4 5 6 7
+
+END

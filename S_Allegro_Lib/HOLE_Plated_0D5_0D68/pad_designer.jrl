@@ -1,0 +1,13 @@
+\t (00:00:00) pad_designer 16.6-2015 S069 (v16-6-112FN) Windows 32
+\t (00:00:00)     Journal start - Wed Aug 25 13:56:09 2021
+\t (00:00:00)         Host=RM-DZ021 User=Administrator Pid=14436 CPUs=12
+\t (00:00:00) CmdLine= D:\Candence\Cadence\Cadence_SPB_16.6\tools\pcb\bin\pad_designer.exe D:\ALLEGRO_FOOTPRINT\S_Allegro_Lib\HOLE_Plated_0D5_0D68\hole_plated_0d5_0d68.pad
+\t (00:00:00) 
+\i (00:00:01) setwindow form.padedit
+\i (00:00:01) FORM padedit layers  
+\i (00:00:03) FORM padedit grid row pastemask_bottom 
+\i (00:00:04) FORM padedit grid row pastemask_top 
+\i (00:00:09) pse_save 
+\i (00:00:10) fillin yes 
+\i (00:00:11) pse_exit
+\t (00:00:11)     Journal end - Wed Aug 25 13:56:21 2021

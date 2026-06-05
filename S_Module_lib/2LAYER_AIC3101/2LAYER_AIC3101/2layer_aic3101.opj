@@ -1,0 +1,35 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\2layer_aic3101.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify))
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\2layer_aic3101.dsn")
+      (Path "Design Resources" ".\2layer_aic3101.dsn" "SCHEMATIC1"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -30 0 200 0 150"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -30 25 1623 25 611")
+        (Scroll "-15 63")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "C:\CADENCE\S_LIB\S_MODULE_LIB\2LAYER_AIC3101\2LAYER_AIC3101\2LAYER_AIC3101.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "05-Audio"))))

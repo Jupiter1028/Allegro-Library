@@ -1,0 +1,14 @@
+\t (00:00:01) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:01)     Journal start - Fri Jun 13 22:41:14 2025
+\t (00:00:01)         Host=JUPITER User=zhulei Pid=17648 CPUs=6
+\t (00:00:01) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CASE-B-3528\CASE-B-3528.dra
+\t (00:00:01) 
+\t (00:00:01) Opening existing design...
+\d (00:00:01) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CASE-B-3528/CASE-B-3528.dra
+\i (00:00:01) trapsize 475
+\i (00:00:01) trapsize 466
+\i (00:00:01) trapsize 476
+\i (00:00:02) trapsize 561
+\i (00:00:02) trapsize 566
+\i (00:00:04) exit 
+\t (00:00:04)     Journal end - Fri Jun 13 22:41:17 2025

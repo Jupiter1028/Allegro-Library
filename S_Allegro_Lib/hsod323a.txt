@@ -1,0 +1,13 @@
+(DEVICE FILE: hsod323a)
+
+PACKAGE hsod323a
+CLASS IC
+PINCOUNT 2
+
+PINORDER hsod323a  1 2
+
+PINSWAP hsod323a  1 2
+
+FUNCTION hsod323a hsod323a  1 2
+
+END

@@ -1,0 +1,13 @@
+(DEVICE FILE: ipex)
+
+PACKAGE ipex
+CLASS IC
+PINCOUNT 4
+
+PINORDER ipex  1 2 3 4
+
+PINSWAP ipex  1 2 3 4
+
+FUNCTION ipex ipex  1 2 3 4
+
+END

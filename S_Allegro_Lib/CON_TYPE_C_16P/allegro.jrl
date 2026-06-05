@@ -1,0 +1,24 @@
+\t (00:00:01) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:01)     Journal start - Thu Jul 31 14:37:09 2025
+\t (00:00:01)         Host=DESKTOP-EFCLJ64 User=zhulei Pid=107552 CPUs=16
+\t (00:00:01) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CON_TYPE_C_16P\CON_TYPE_C_16P.dra
+\t (00:00:01) 
+   (00:00:02) Loading skillExt.cxt 
+   (00:00:02) Loading axlcore.cxt 
+\t (00:00:02) Opening existing design...
+\d (00:00:02) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CON_TYPE_C_16P/CON_TYPE_C_16P.dra
+\i (00:00:02) trapsize 2250
+\i (00:00:02) trapsize 2209
+\i (00:00:03) trapsize 2257
+\i (00:00:03) trapsize 2699
+\i (00:00:03) trapsize 2699
+\i (00:00:08) show element 
+\i (00:00:10) pick grid 112.688 -1.051
+\t (00:00:10) last pick:  100.000 0.000
+\i (00:00:16) setwindow text
+\i (00:00:16) close 
+\i (03:07:11) setwindow pcb
+\i (03:07:11) exit 
+\e (03:07:12) Do you want to save the changes you made to CON_TYPE_C_16P.dra?
+\i (03:07:13) fillin no 
+\t (03:07:13)     Journal end - Thu Jul 31 17:44:22 2025

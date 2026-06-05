@@ -1,0 +1,79 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File "D:\TEMP\TLV62569APDRLR\TLV62569APDRLR.DSN"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify)
+    (ANNOTATE_Scope "0")
+    (ANNOTATE_Mode "1")
+    (ANNOTATE_Action "0")
+    (Annotate_Page_Order "0")
+    (ANNOTATE_Reset_References_to_1 "FALSE")
+    (ANNOTATE_No_Page_Number_Change "FALSE")
+    (ANNOTATE_Property_Combine "{Value}{Source Package}{POWER_GROUP}")
+    (ANNOTATE_IncludeNonPrimitive "FALSE")
+    (ANNOTATE_PreserveDesignator "FALSE")
+    (ANNOTATE_PreserveUserEdits "FALSE")
+    (ANNOTATE_Refdes_Control_Required "FALSE")
+    (Update_Instace_for_External_Design "FALSE")
+    (Annotate_type "Default")
+    (width_pages "100")
+    (width_start "80")
+    (width_End "80")
+    (Netlist_TAB "0"))
+  (Folder "Outputs"
+    (File "d:\temp\tlv62569apdrlr\allegro\netlist.log")
+    (File "d:\temp\tlv62569apdrlr\allegro\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File "d:\temp\tlv62569apdrlr\allegro\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File "d:\temp\tlv62569apdrlr\allegro\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "Referenced Projects")
+  (PartMRUSelector
+    (DCDC_TLV62569APDRLR
+      (FullPartName "DCDC_TLV62569APDRLR.Normal")
+      (LibraryName "D:\BAIDUSYNCDISK\EDA_LIB\S_SYMBOL_LIB\S_SYMBOL_LIB.OLB")
+      (DeviceIndex "0"))
+    (L_1uH_3A_DFE2520
+      (FullPartName "L_1uH_3A_DFE2520.Normal")
+      (LibraryName "D:\BAIDUSYNCDISK\EDA_LIB\S_SYMBOL_LIB\S_SYMBOL_LIB.OLB")
+      (DeviceIndex "0"))
+    (C0402_10pF_50V_NP0
+      (FullPartName "C0402_10pF_50V_NP0.Normal")
+      (LibraryName "D:\BAIDUSYNCDISK\EDA_LIB\S_SYMBOL_LIB\S_SYMBOL_LIB.OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" "D:\TEMP\TLV62569APDRLR\TLV62569APDRLR.DSN")
+      (Path "Design Resources" "D:\TEMP\TLV62569APDRLR\TLV62569APDRLR.DSN"
+         "SCHEMATIC1")
+      (Path "Design Resources" "D:\TEMP\TLV62569APDRLR\TLV62569APDRLR.DSN"
+         "Design Cache")
+      (Path "Outputs"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 0 200 0 421"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 78 1422 78 538")
+        (Scroll "-68 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "D:\TEMP\TLV62569APDRLR\TLV62569APDRLR.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "TLV62569APDRLR")))
+  (MPSSessionName "zhulei")
+  (ISPCBBASICLICENSE "false"))

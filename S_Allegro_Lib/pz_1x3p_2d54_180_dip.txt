@@ -1,0 +1,13 @@
+(DEVICE FILE: pz_1x3p_2d54_180_dip)
+
+PACKAGE pz_1x3p_2d54_180_dip
+CLASS IC
+PINCOUNT 3
+
+PINORDER pz_1x3p_2d54_180_dip  1 2 3
+
+PINSWAP pz_1x3p_2d54_180_dip  1 2 3
+
+FUNCTION pz_1x3p_2d54_180_dip pz_1x3p_2d54_180_dip  1 2 3
+
+END

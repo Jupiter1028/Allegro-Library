@@ -1,0 +1,19 @@
+\t (00:00:00) pad_designer 16.6-2015 S069 (v16-6-112FN) Windows 32
+\t (00:00:00)     Journal start - Mon Mar 23 10:37:51 2026
+\t (00:00:00)         Host=DESKTOP-0J32Q43 User=HJKJ-zl Pid=48924 CPUs=16
+\t (00:00:00) CmdLine= d:\cadence\cadence\cadence_spb_16.6\tools\pcb\bin\pad_designer.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\hole_cir80.pad
+\t (00:00:00) 
+\i (00:00:03) setwindow form.padedit
+\i (00:00:03) FORM padedit layers  
+\i (00:00:06) FORM padedit grid row soldermask_top 
+\i (00:00:10) FORM padedit geometry Circle 
+\i (00:00:15) FORM padedit width 145 
+\i (00:00:18) FORM padedit grid rpopup soldermask_top Copy 
+\i (00:00:19) FORM padedit grid row soldermask_bottom 
+\i (00:00:20) FORM padedit grid rpopup soldermask_bottom Paste 
+\i (00:00:22) pse_save 
+\i (00:00:23) fillin yes 
+\i (00:00:25) FORM padedit crossbox YES 
+\i (00:00:26) FORM padedit stackbox YES 
+\i (00:00:29) pse_exit
+\t (00:00:29)     Journal end - Mon Mar 23 10:38:21 2026

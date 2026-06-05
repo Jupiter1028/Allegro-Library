@@ -1,0 +1,24 @@
+\t (00:00:01) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:01)     Journal start - Sat Jan 18 19:12:46 2025
+\t (00:00:01)         Host=JUPITER User=zhulei Pid=19608 CPUs=6
+\t (00:00:01) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:01) 
+\t (00:00:02) Starting new design...
+\i (00:00:03) trapsize 641
+\i (00:00:03) trapsize 629
+\i (00:00:03) trapsize 643
+\i (00:00:04) trapsize 568
+\i (00:00:04) trapsize 1069
+\i (00:00:05) generaledit 
+\i (00:00:05) trapsize 1526
+\i (00:00:09) trapsize 1069
+\i (00:00:11) open 
+\i (00:00:17) fillin "D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\EPC19\EPC19.dra"
+\i (00:00:17) cd "D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\EPC19"
+\t (00:00:17) Opening existing design...
+\i (00:00:18) trapsize 383
+\i (00:00:18) trapsize 376
+\i (00:00:18) trapsize 383
+\i (00:00:18) trapsize 510
+\i (00:00:19) trapsize 515
+\t (00:00:19)     Journal end - Sat Jan 18 19:13:04 2025

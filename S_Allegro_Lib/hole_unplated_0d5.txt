@@ -1,0 +1,11 @@
+(DEVICE FILE: hole_unplated_0d5)
+
+PACKAGE hole_unplated_0d5
+CLASS IO
+PINCOUNT 1
+
+PINORDER hole_unplated_0d5  1
+
+FUNCTION hole_unplated_0d5 hole_unplated_0d5  1
+
+END

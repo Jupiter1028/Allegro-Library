@@ -1,0 +1,47 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Wed Aug 25 13:58:47 2021
+\t (00:00:00)         Host=RM-DZ021 User=Administrator Pid=14436 CPUs=12
+\t (00:00:00) CmdLine= D:\Candence\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\ALLEGRO_FOOTPRINT\S_Allegro_Lib\HOLE_Plated_0D5_0D68\HOLE_Plated_0D5_0D68.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\d (00:00:00) Design opened: D:/ALLEGRO_FOOTPRINT/S_Allegro_Lib/HOLE_Plated_0D5_0D68/HOLE_Plated_0D5_0D68.dra
+\i (00:00:00) trapsize 209
+\i (00:00:00) trapsize 206
+\i (00:00:00) trapsize 210
+\i (00:00:00) trapsize 210
+\i (00:00:04) color192 
+\i (00:00:04) setwindow cvf.dialog
+\i (00:00:04) cvf layer_mode
+\i (00:00:06) cvf layer_tree_item 'Board Geometry'
+\i (00:00:06) cvf layer_tree_item 'Package Geometry'
+\i (00:00:09) cvf layers_visible package_geometry/all_row TRUE
+\i (00:00:10) cvf layers_visible package_geometry/all_row FALSE
+\i (00:00:11) cvf apply
+\i (00:00:12) cvf layers_color package_geometry/soldermask_top 1
+\i (00:00:14) cvf layers_visible package_geometry/soldermask_top TRUE
+\i (00:00:15) cvf apply
+\i (00:00:17) cvf layer_tree_item 'Board Geometry'
+\i (00:00:19) cvf global_invisible
+\i (00:00:21) cvf apply
+\i (00:00:22) cvf layer_tree_item 'Package Geometry'
+\i (00:00:23) cvf layers_visible package_geometry/soldermask_top TRUE
+\i (00:00:24) cvf apply
+\i (00:00:27) cvf layers_visible package_geometry/silkscreen_top TRUE
+\i (00:00:28) cvf apply
+\i (00:00:33) cvf layers_visible package_geometry/all_row TRUE
+\i (00:00:34) cvf apply
+\i (00:00:35) setwindow pcb
+\i (00:00:35) zoom out 1 
+\i (00:00:35) setwindow pcb
+\i (00:00:35) zoom out -0.4552 -0.0750
+\i (00:00:35) trapsize 420
+\i (00:00:37) setwindow cvf.dialog
+\i (00:00:37) cvf layer_tree_item 'Board Geometry'
+\i (00:00:38) cvf layers_visible board_geometry/all_row TRUE
+\i (00:00:39) cvf apply
+\i (00:00:42) cvf cancel
+\i (00:00:45) setwindow pcb
+\i (00:00:45) exit 
+\e (00:00:45) Do you want to save the changes you made to HOLE_Plated_0D5_0D68.dra?
+\i (00:00:47) fillin no 
+\t (00:00:47)     Journal end - Wed Aug 25 13:59:33 2021

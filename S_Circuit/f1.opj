@@ -1,0 +1,29 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\tlv62569apdrlr.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify))
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\tlv62569apdrlr.dsn")
+      (Path "Design Resources" ".\tlv62569apdrlr.dsn" "SCHEMATIC1")
+      (Path "Design Resources" ".\tlv62569apdrlr.dsn" "Design Cache"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -8 -31 0 200 0 421"))
+      (Tab 0)))
+  (PartMRUSelector
+    (DCDC_TLV62569APDRLR
+      (FullPartName "DCDC_TLV62569APDRLR.Normal")
+      (LibraryName "D:\BAIDUSYNCDISK\EDA_LIB\S_SYMBOL_LIB\S_SYMBOL_LIB.OLB")
+      (DeviceIndex "0"))))

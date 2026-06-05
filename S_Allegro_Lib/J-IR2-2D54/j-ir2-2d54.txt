@@ -1,0 +1,13 @@
+(DEVICE FILE: j-ir2-2d54)
+
+PACKAGE j-ir2-2d54
+CLASS IC
+PINCOUNT 3
+
+PINORDER j-ir2-2d54  1 2 3
+
+PINSWAP j-ir2-2d54  1 2 3
+
+FUNCTION j-ir2-2d54 j-ir2-2d54  1 2 3
+
+END

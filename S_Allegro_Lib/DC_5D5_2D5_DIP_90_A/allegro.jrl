@@ -1,0 +1,23 @@
+\t (00:00:05) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:05)     Journal start - Mon Apr 03 19:48:51 2023
+\t (00:00:05)         Host=JUPITER User=zhulei Pid=2888 CPUs=6
+\t (00:00:05) CmdLine= C:\Cadence\Cadence\Cadence_SPB_16.6\\tools\pcb\bin\allegro.exe
+\t (00:00:05) 
+   (00:00:08) Loading skillExt.cxt 
+   (00:00:08) Loading axlcore.cxt 
+\t (00:00:09) Starting new design...
+\i (00:00:09) trapsize 641
+\i (00:00:09) trapsize 629
+\i (00:00:09) trapsize 643
+\i (00:00:10) trapsize 1069
+\i (00:00:11) placementedit 
+\i (00:00:13) GTSys_GTCmdg OpenDianLuJL 
+\i (00:00:13) placementedit 
+\i (00:00:43) xhilite 
+\i (00:00:44) xname_flush 
+\i (00:00:44) done 
+\i (00:00:44) placementedit 
+\i (00:00:46) exit 
+\e (00:00:46) Do you want to save the changes you made to unnamed.brd?
+\i (00:00:48) fillin no 
+\t (00:00:48)     Journal end - Mon Apr 03 19:49:34 2023

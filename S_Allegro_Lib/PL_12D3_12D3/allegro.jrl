@@ -1,0 +1,22 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Wed Mar 08 23:07:10 2023
+\t (00:00:00)         Host=JUPITER User=zhulei Pid=10544 CPUs=6
+\t (00:00:00) CmdLine= C:\Cadence\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:00) 
+\t (00:00:01) Starting new design...
+\i (00:00:01) trapsize 641
+\i (00:00:01) trapsize 629
+\i (00:00:01) trapsize 643
+\i (00:00:02) trapsize 1069
+\i (00:00:03) generaledit 
+\i (00:00:03) trapsize 1526
+\i (00:00:20) open 
+\i (00:00:38) fillin "D:\TEMP\ind-smd_l5_2-w5_1.dra"
+\i (00:00:38) cd "D:\TEMP"
+\t (00:00:38) Opening existing design...
+\i (00:00:38) trapsize 631
+\i (00:00:38) trapsize 612
+\i (00:00:38) trapsize 631
+\i (00:00:39) trapsize 530
+\i (00:00:39) trapsize 1289
+\t (00:00:39)     Journal end - Wed Mar 08 23:07:48 2023

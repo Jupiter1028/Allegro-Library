@@ -1,0 +1,35 @@
+\t (00:00:01) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:01)     Journal start - Sun Jan 19 15:51:48 2025
+\t (00:00:01)         Host=JUPITER User=zhulei Pid=19796 CPUs=6
+\t (00:00:01) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:01) 
+\t (00:00:02) Starting new design...
+\i (00:00:03) trapsize 641
+\i (00:00:03) trapsize 629
+\i (00:00:03) trapsize 643
+\i (00:00:04) trapsize 568
+\i (00:00:04) trapsize 1069
+\i (00:00:05) generaledit 
+\i (00:00:39) zoom out 1 
+\i (00:00:39) setwindow pcb
+\i (00:00:39) zoom out 19330.8 10114.5
+\i (00:00:39) trapsize 1069
+\i (00:00:39) zoom out 1 
+\i (00:00:39) setwindow pcb
+\i (00:00:39) zoom out 19330.8 10114.5
+\i (00:00:39) trapsize 1069
+\i (00:00:39) zoom out 1 
+\i (00:00:39) setwindow pcb
+\i (00:00:39) zoom out 19330.8 10114.5
+\i (00:00:39) trapsize 1069
+\i (00:00:41) trapsize 1526
+\i (00:00:46) open 
+\i (00:01:00) fillin "D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\VSON_8_EP_3x3\VSON_8_EP_3x3.dra"
+\i (00:01:00) cd "D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\VSON_8_EP_3x3"
+\t (00:01:00) Opening existing design...
+\i (00:01:00) trapsize 358
+\i (00:01:00) trapsize 349
+\i (00:01:01) trapsize 358
+\i (00:01:01) trapsize 544
+\i (00:01:01) trapsize 544
+\t (00:01:01)     Journal end - Sun Jan 19 15:52:48 2025

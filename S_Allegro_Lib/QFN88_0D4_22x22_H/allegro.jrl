@@ -1,0 +1,33 @@
+\t (00:00:02) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:02)     Journal start - Tue Mar 14 15:59:32 2023
+\t (00:00:02)         Host=DIANKEZHINENG User=benjamin Pid=13560 CPUs=8
+\t (00:00:02) CmdLine= D:\Cadence\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\QFN88_0D4_22x22_H\qfn88_0d4_22x22_H.dra
+\t (00:00:02) 
+\t (00:00:05) Opening existing design...
+\d (00:00:05) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/QFN88_0D4_22x22_H/qfn88_0d4_22x22_H.dra
+\i (00:00:06) trapsize 1018
+\i (00:00:06) trapsize 1005
+\i (00:00:06) trapsize 1020
+\i (00:00:06) trapsize 1020
+\i (00:00:07) etchedit 
+\i (00:00:10) trapsize 2338
+\i (00:00:19) zoom fit 
+\i (00:00:19) trapsize 789
+\i (00:00:35) show measure 
+\i (00:00:38) setwindow form.find
+\i (00:00:38) FORM find all_off  
+\i (00:00:39) FORM find vias YES 
+\i (00:00:40) FORM find pins YES 
+\i (00:00:40) FORM find vias NO 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) pick grid -4.9074 4.1817
+\t (00:00:42) last pick:  -5.0800 4.4450
+\i (00:00:43) pick grid -4.9232 3.7399
+\t (00:00:43) last pick:  -5.0800 3.8100
+\i (00:00:45) setwindow text
+\i (00:00:45) close 
+\i (00:04:43) setwindow pcb
+\i (00:04:43) exit 
+\e (00:04:43) Do you want to save the changes you made to qfn88_0d4_22x22_H.dra?
+\i (00:04:45) fillin no 
+\t (00:04:46)     Journal end - Tue Mar 14 16:04:17 2023

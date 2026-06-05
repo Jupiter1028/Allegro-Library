@@ -1,0 +1,13 @@
+(DEVICE FILE: stamp-1x5-80-32)
+
+PACKAGE stamp-1x5-80-32
+CLASS IC
+PINCOUNT 5
+
+PINORDER stamp-1x5-80-32  1 2 3 4 5
+
+PINSWAP stamp-1x5-80-32  1 2 3 4 5
+
+FUNCTION stamp-1x5-80-32 stamp-1x5-80-32  1 2 3 4 5
+
+END

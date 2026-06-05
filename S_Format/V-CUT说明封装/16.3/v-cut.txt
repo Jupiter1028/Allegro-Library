@@ -1,0 +1,11 @@
+(DEVICE FILE: v-cut)
+
+PACKAGE v-cut
+CLASS IC
+PINCOUNT 0
+
+PINORDER v-cut 
+
+FUNCTION v-cut v-cut 
+
+END

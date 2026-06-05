@@ -1,0 +1,13 @@
+(DEVICE FILE: sw_3_6_3d5_smt)
+
+PACKAGE sw_3_6_3d5_smt
+CLASS IC
+PINCOUNT 4
+
+PINORDER sw_3_6_3d5_smt  1 2 3 4
+
+PINSWAP sw_3_6_3d5_smt  1 2 3 4
+
+FUNCTION sw_3_6_3d5_smt sw_3_6_3d5_smt  1 2 3 4
+
+END

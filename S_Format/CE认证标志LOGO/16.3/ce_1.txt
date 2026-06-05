@@ -1,0 +1,11 @@
+(DEVICE FILE: ce_1)
+
+PACKAGE ce_1
+CLASS IC
+PINCOUNT 0
+
+PINORDER ce_1 
+
+FUNCTION ce_1 ce_1 
+
+END

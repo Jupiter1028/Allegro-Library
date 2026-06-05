@@ -1,0 +1,113 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Thu Oct 09 16:55:09 2025
+\t (00:00:00)         Host=DESKTOP-EFCLJ64 User=zhulei Pid=21448 CPUs=16
+\t (00:00:00) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CON_PZ254_1X4P\CON_PZ254_1X4P.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\d (00:00:00) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CON_PZ254_1X4P/CON_PZ254_1X4P.dra
+\i (00:00:01) trapsize 621
+\i (00:00:01) trapsize 610
+\i (00:00:01) trapsize 623
+\i (00:00:01) trapsize 745
+\i (00:00:01) trapsize 745
+\i (00:00:16) zoom out 1 
+\i (00:00:16) setwindow pcb
+\i (00:00:16) zoom out 4.3279 1.8894
+\i (00:00:16) trapsize 1490
+\i (00:00:16) zoom out 1 
+\i (00:00:16) setwindow pcb
+\i (00:00:16) zoom out 15.5377 5.5230
+\i (00:00:16) trapsize 2979
+\i (00:00:17) zoom in 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom in -5.4079 -1.8363
+\i (00:00:17) trapsize 1490
+\i (00:00:17) zoom in 1 
+\i (00:00:17) setwindow pcb
+\i (00:00:17) zoom in -5.4079 -1.8362
+\i (00:00:17) trapsize 745
+\i (00:00:23) padeditdb 
+\i (00:00:27) pick grid 1.4598 3.6609
+\t (00:00:27) last pick:  1.4600 3.6600
+\i (00:00:27) zoom in 1 
+\i (00:00:27) setwindow pcb
+\i (00:00:27) zoom in -5.2440 -1.2552
+\i (00:00:27) trapsize 372
+\i (00:00:27) zoom in 1 
+\i (00:00:27) setwindow pcb
+\i (00:00:27) zoom in -5.2589 -1.2626
+\i (00:00:27) trapsize 186
+\i (00:02:12) color192 
+\i (00:02:12) setwindow cvf.dialog
+\i (00:02:12) cvf layer_mode
+\i (00:02:17) cvf layers_visible package_geometry/all_row TRUE
+\i (00:02:19) cvf layers_visible package_geometry/all_row FALSE
+\i (00:02:20) cvf apply
+\i (00:02:21) cvf layers_visible package_geometry/pastemask_top TRUE
+\i (00:02:22) cvf apply
+\i (00:02:25) setwindow pcb
+\i (00:02:25) zoom out 1 
+\i (00:02:25) setwindow pcb
+\i (00:02:25) zoom out -2.9945 -0.1229
+\i (00:02:25) trapsize 372
+\i (00:02:25) zoom out 1 
+\i (00:02:25) setwindow pcb
+\i (00:02:25) zoom out -3.0913 -0.1676
+\i (00:02:25) trapsize 745
+\i (00:02:25) zoom out 1 
+\i (00:02:25) setwindow pcb
+\i (00:02:25) zoom out -3.0542 -0.3017
+\i (00:02:25) trapsize 1490
+\i (00:02:26) zoom in 1 
+\i (00:02:26) setwindow pcb
+\i (00:02:26) zoom in -1.6836 -0.1082
+\i (00:02:26) trapsize 745
+\i (00:02:26) zoom in 1 
+\i (00:02:26) setwindow pcb
+\i (00:02:26) zoom in -1.6836 -0.1380
+\i (00:02:26) trapsize 372
+\i (00:02:26) zoom in 1 
+\i (00:02:26) setwindow pcb
+\i (00:02:26) zoom in -1.6836 -0.1603
+\i (00:02:26) trapsize 186
+\i (00:02:35) setwindow cvf.dialog
+\i (00:02:35) cvf layers_visible package_geometry/silkscreen_top TRUE
+\i (00:02:38) cvf cancel
+\i (00:02:39) setwindow pcb
+\i (00:02:39) show element 
+\i (00:02:41) pick grid -1.3075 -0.1007
+\t (00:02:41) last pick:  -1.3100 -0.1000
+\i (00:02:43) setwindow text
+\i (00:02:43) close 
+\i (00:02:46) setwindow pcb
+\i (00:02:46) padeditdb 
+\i (00:02:47) setwindow form.mini
+\i (00:02:47) FORM mini padlist HOLE_0D85 
+\i (00:02:47) FORMDBLCLK mini padlist HOLE_0D85 
+\i (00:02:53) setwindow form.padedit
+\i (00:02:53) FORM padedit layers  
+\i (00:03:07) pse_exit
+\i (00:03:09) setwindow pcb
+\i (00:03:09) exit 
+\e (00:03:09) Do you want to save the changes you made to CON_PZ254_1X4P.dra?
+\i (00:03:11) fillin menu_cancel 
+\i (00:03:12) zoom out 1 
+\i (00:03:12) setwindow pcb
+\i (00:03:12) zoom out -0.5849 0.3835
+\i (00:03:12) trapsize 372
+\i (00:03:12) zoom out 1 
+\i (00:03:12) setwindow pcb
+\i (00:03:12) zoom out -0.0263 -0.8157
+\i (00:03:12) trapsize 745
+\i (00:05:02) zoom out 1 
+\i (00:05:02) setwindow pcb
+\i (00:05:02) zoom out 4.6960 1.3444
+\i (00:05:02) trapsize 1490
+\i (00:05:03) exit 
+\e (00:05:03) Do you want to save the changes you made to CON_PZ254_1X4P.dra?
+\i (00:05:05) fillin menu_cancel 
+\i (01:14:14) exit 
+\e (01:14:14) Do you want to save the changes you made to CON_PZ254_1X4P.dra?
+\e (01:14:15) Window is disabled, command may not be allowed: exit
+\i (01:14:17) fillin no 
+\t (01:14:17)     Journal end - Thu Oct 09 18:09:26 2025

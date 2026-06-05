@@ -1,0 +1,23 @@
+\t (00:00:13) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:13)     Journal start - Wed Apr 19 14:29:09 2023
+\t (00:00:13)         Host=DESKTOP-EFCLJ64 User=zhulei Pid=13140 CPUs=16
+\t (00:00:13) CmdLine= C:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:13) 
+\d (00:00:13) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CON_TYPE-C_24_MALE_SMD_90/CON_TYPE-C_24_MALE_SMD_90.dra
+\i (00:00:14) zoom in 1 
+\i (00:00:14) setwindow pcb
+\i (00:00:14) zoom in -5.1900 1.0201
+\i (00:00:14) trapsize 632
+\i (00:00:14) zoom in 1 
+\i (00:00:14) setwindow pcb
+\i (00:00:14) zoom in -5.1268 0.9318
+\i (00:00:14) trapsize 316
+\i (00:00:16) show element 
+\i (00:00:18) setwindow form.find
+\i (00:00:18) FORM find all_off  
+\i (00:00:19) FORM find pins YES 
+\i (00:00:24) setwindow pcb
+\i (00:00:24) exit 
+\e (00:00:24) Do you want to save the changes you made to CON_TYPE-C_24_MALE_SMD_90.dra?
+\i (00:00:25) fillin no 
+\t (00:00:25)     Journal end - Wed Apr 19 14:29:21 2023

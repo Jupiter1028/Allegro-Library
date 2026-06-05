@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : CD54_3.dra                                    )
+(    Software Version : 16.6-2015S108                                 )
+(    Date/Time        : Sat Jan 03 18:08:15 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CD54_3
+    Name      = cd54_3.psm
+    User      = zhulei
+    Machine   = JUPITER
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

@@ -1,0 +1,22 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Mon Dec 22 11:28:16 2025
+\t (00:00:00)         Host=DESKTOP-EFCLJ64 User=zhulei Pid=18740 CPUs=16
+\t (00:00:00) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\DFN1006_2\dfn1006_2.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\d (00:00:00) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/DFN1006_2/dfn1006_2.dra
+\i (00:00:01) trapsize 58
+\i (00:00:01) trapsize 57
+\i (00:00:01) trapsize 58
+\i (00:00:01) trapsize 70
+\i (00:00:01) trapsize 70
+\i (00:00:04) zoom out 1 
+\i (00:00:04) setwindow pcb
+\i (00:00:04) zoom out 69.47 -0.28
+\i (00:00:04) trapsize 140
+\i (00:00:05) zoom in 1 
+\i (00:00:05) setwindow pcb
+\i (00:00:05) zoom in 0.78 -2.80
+\i (00:00:05) trapsize 70
+\i (00:00:07) exit 
+\t (00:00:07)     Journal end - Mon Dec 22 11:28:22 2025

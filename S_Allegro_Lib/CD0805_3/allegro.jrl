@@ -1,0 +1,30 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Wed Jan 21 16:41:36 2026
+\t (00:00:00)         Host=DESKTOP-0J32Q43 User=HJKJ-zl Pid=21912 CPUs=16
+\t (00:00:00) CmdLine= d:\cadence\cadence\cadence_spb_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CD0805_3\CD0805_3.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\d (00:00:00) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CD0805_3/CD0805_3.dra
+\i (00:00:01) trapsize 1639
+\i (00:00:01) trapsize 1609
+\i (00:00:01) trapsize 1644
+\i (00:00:01) trapsize 1943
+\i (00:00:01) trapsize 1986
+\i (00:00:03) zoom in 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom in 2.4003 0.1191
+\i (00:00:03) trapsize 993
+\i (00:00:03) zoom in 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom in 2.4003 0.1192
+\i (00:00:03) trapsize 496
+\i (00:00:04) zoom out 1 
+\i (00:00:04) setwindow pcb
+\i (00:00:04) zoom out 3.3833 -2.2439
+\i (00:00:04) trapsize 993
+\i (00:00:05) zoom in 1 
+\i (00:00:05) setwindow pcb
+\i (00:00:05) zoom in -2.3755 1.2114
+\i (00:00:05) trapsize 496
+\i (00:00:10) exit 
+\t (00:00:10)     Journal end - Wed Jan 21 16:41:46 2026

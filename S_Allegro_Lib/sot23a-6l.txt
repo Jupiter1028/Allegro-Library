@@ -1,0 +1,13 @@
+(DEVICE FILE: sot23a-6l)
+
+PACKAGE sot23a-6l
+CLASS IC
+PINCOUNT 6
+
+PINORDER sot23a-6l  1 2 3 4 5 6
+
+PINSWAP sot23a-6l  1 2 3 4 5 6
+
+FUNCTION sot23a-6l sot23a-6l  1 2 3 4 5 6
+
+END

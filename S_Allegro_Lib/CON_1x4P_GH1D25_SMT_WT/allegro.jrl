@@ -1,0 +1,60 @@
+\t (00:00:01) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:01)     Journal start - Thu Jun 12 15:13:19 2025
+\t (00:00:01)         Host=DESKTOP-EFCLJ64 User=zhulei Pid=2468 CPUs=16
+\t (00:00:01) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\CON_1x4P_GH1D25_SMT_WT\CON_1x4P_GH1D25_SMT_WT.dra
+\t (00:00:01) 
+\t (00:00:01) Opening existing design...
+\d (00:00:01) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/CON_1x4P_GH1D25_SMT_WT/CON_1x4P_GH1D25_SMT_WT.dra
+\i (00:00:01) trapsize 412
+\i (00:00:01) trapsize 404
+\i (00:00:01) trapsize 413
+\i (00:00:02) trapsize 494
+\i (00:00:02) trapsize 494
+\i (00:00:03) zoom out 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom out -3.6307 -3.8493
+\i (00:00:03) trapsize 988
+\i (00:00:07) 3d_viewer 
+\i (00:00:07) setwindow pcb3D
+\i (00:00:07) trapsize 988
+\i (00:00:10) setwindow pcb
+\i (00:00:10) step pkg map 
+\i (00:00:19) setwindow form.pkgmap3d
+\i (00:00:19) FORM pkgmap3d stplist CON_1x4P_GH1D25_WT.step 
+\i (00:00:24) FORM pkgmap3d rotation_z 180 
+\i (00:00:27) FORM pkgmap3d arrow_down  
+\i (00:00:28) FORM pkgmap3d arrow_down  
+\i (00:00:28) FORM pkgmap3d arrow_down  
+\i (00:00:28) FORM pkgmap3d arrow_down  
+\i (00:00:28) FORM pkgmap3d arrow_down  
+\i (00:00:28) FORM pkgmap3d arrow_down  
+\i (00:00:28) FORM pkgmap3d arrow_down  
+\i (00:00:29) FORM pkgmap3d arrow_down  
+\i (00:00:29) FORM pkgmap3d arrow_down  
+\i (00:00:29) FORM pkgmap3d arrow_down  
+\i (00:00:29) FORM pkgmap3d arrow_down  
+\i (00:00:29) FORM pkgmap3d arrow_down  
+\i (00:00:30) FORM pkgmap3d arrow_down  
+\i (00:00:30) FORM pkgmap3d arrow_down  
+\i (00:00:30) FORM pkgmap3d arrow_down  
+\i (00:00:30) FORM pkgmap3d arrow_down  
+\i (00:00:33) FORM pkgmap3d save_current  
+\i (00:00:33) FORM pkgmap3d done  
+\i (00:00:35) setwindow pcb
+\i (00:00:35) 3d_viewer 
+\i (00:00:35) setwindow pcb3D
+\i (00:00:35) trapsize 988
+\i (00:00:40) setwindow pcb
+\i (00:00:40) step pkg map 
+\i (00:50:12) setwindow form.pkgmap3d
+\i (00:50:12) FORM pkgmap3d done  
+\i (02:03:49) setwindow pcb
+\i (02:03:49) 3d_viewer 
+\i (02:03:49) setwindow pcb3D
+\i (02:03:49) trapsize 988
+\i (02:04:02) setwindow pcb
+\i (02:04:02) save 
+\i (02:04:03) fillin yes 
+\t (02:04:04) Symbol 'con_1x4p_gh1d25_smt_wt.psm' created.
+\i (02:04:05) exit 
+\t (02:04:06)     Journal end - Thu Jun 12 17:17:24 2025

@@ -1,0 +1,13 @@
+(DEVICE FILE: smb)
+
+PACKAGE smb
+CLASS IC
+PINCOUNT 2
+
+PINORDER smb  1 2
+
+PINSWAP smb  1 2
+
+FUNCTION smb smb  1 2
+
+END

@@ -1,0 +1,83 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Mon Mar 23 10:39:31 2026
+\t (00:00:00)         Host=DESKTOP-0J32Q43 User=HJKJ-zl Pid=28912 CPUs=16
+\t (00:00:00) CmdLine= d:\cadence\cadence\cadence_spb_16.6\tools\pcb\bin\allegro.exe D:\BaiduSyncdisk\EDA_Lib\S_Allegro_Lib\HOLE2D5_5D5\hole2d5_5d5.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\d (00:00:00) Design opened: D:/BaiduSyncdisk/EDA_Lib/S_Allegro_Lib/HOLE2D5_5D5/hole2d5_5d5.dra
+\i (00:00:01) trapsize 915
+\i (00:00:01) trapsize 899
+\i (00:00:01) trapsize 918
+\i (00:00:01) trapsize 797
+\i (00:00:01) trapsize 797
+\i (00:00:03) redraw 
+\i (00:00:03) 3d_viewer 
+\i (00:00:03) setwindow pcb3D
+\i (00:00:03) trapsize 797
+\i (00:00:10) setwindow pcb
+\i (00:00:10) show element 
+\i (00:00:11) pick grid 28.14 24.96
+\t (00:00:11) last pick:  0.00 0.00
+\i (00:00:18) setwindow text
+\i (00:00:18) close 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom in 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom in -89.77 -110.48
+\i (00:00:19) trapsize 398
+\i (00:00:19) zoom in 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom in -194.14 -110.48
+\i (00:00:19) trapsize 199
+\i (00:00:19) zoom in 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom in -194.14 -110.48
+\i (00:00:19) trapsize 100
+\i (00:00:19) zoom out 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom out -162.47 -91.36
+\i (00:00:19) trapsize 199
+\i (00:00:20) zoom out 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom out -162.48 -93.75
+\i (00:00:20) trapsize 398
+\i (00:00:20) zoom out 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom out -153.71 -90.56
+\i (00:00:20) trapsize 797
+\i (00:00:21) zoom in 1 
+\i (00:00:21) setwindow pcb
+\i (00:00:21) zoom in -112.07 31.33
+\i (00:00:21) trapsize 398
+\i (00:00:32) pick grid 197.83 178.73
+\t (00:00:32) last pick:  200.00 200.00
+\i (00:09:54) step pkg map 
+\i (00:09:58) setwindow form.pkgmap3d
+\i (00:09:58) FORM pkgmap3d namefilter_stp HOLE* 
+\i (00:10:02) FORM pkgmap3d stplist HOLE2D5_5D5_H1D6.step 
+\i (00:10:05) FORM pkgmap3d overlay YES 
+\i (00:10:05) FORM pkgmap3d hide_board YES 
+\i (00:10:07) FORM pkgmap3d view_orientation Front 
+\i (00:10:09) FORM pkgmap3d show_step_origin YES 
+\i (00:10:10) FORM pkgmap3d show_step_origin NO 
+\i (00:10:12) FORM pkgmap3d arrow_down  
+\i (00:10:13) FORM pkgmap3d arrow_down  
+\i (00:10:13) FORM pkgmap3d arrow_down  
+\i (00:10:13) FORM pkgmap3d arrow_down  
+\i (00:10:13) FORM pkgmap3d arrow_down  
+\i (00:10:14) FORM pkgmap3d arrow_down  
+\i (00:10:14) FORM pkgmap3d arrow_down  
+\i (00:10:14) FORM pkgmap3d arrow_down  
+\i (00:10:15) FORM pkgmap3d arrow_down  
+\i (00:10:17) FORM pkgmap3d save_current  
+\i (00:10:18) FORM pkgmap3d done  
+\i (00:10:19) setwindow pcb
+\i (00:10:19) 3d_viewer 
+\i (00:10:19) setwindow pcb3D
+\i (00:10:19) trapsize 398
+\i (00:10:25) setwindow pcb
+\i (00:10:25) save 
+\i (00:10:26) fillin yes 
+\t (00:10:27) Symbol 'hole2d5_5d5.psm' created.
+\i (00:10:29) exit 
+\t (00:10:30)     Journal end - Mon Mar 23 10:50:01 2026

@@ -1,0 +1,31 @@
+\t (00:00:00) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:00)     Journal start - Thu Apr 24 16:04:06 2025
+\t (00:00:00)         Host=DESKTOP-EFCLJ64 User=zhulei Pid=19524 CPUs=16
+\t (00:00:00) CmdLine= D:\Cadence\Cadence_SPB_16.6\tools\pcb\bin\allegro.exe D:\Downloads\常用LOGO标识、叠层、阻抗表格、制板工艺说明、邮票孔、光学定位点和V-CUT封装\CE认证标志LOGO\16.3\ce_1.dra
+\t (00:00:00) 
+\t (00:00:00) Opening existing design...
+\i (00:00:02) fillin yes 
+\d (00:00:02) Design opened: D:/Downloads/常用LOGO标识、叠层、阻抗表格、制板工艺说明、邮票孔、光学定位点和V-CUT封装/CE认证标志LOGO/16.3/ce_1.dra
+\i (00:00:02) trapsize 165
+\i (00:00:02) trapsize 162
+\i (00:00:02) trapsize 166
+\i (00:00:02) trapsize 199
+\i (00:00:02) trapsize 199
+\i (00:00:03) zoom out 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom out 129.50 8.54
+\i (00:00:03) trapsize 397
+\i (00:00:03) zoom out 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom out 132.67 7.75
+\i (00:00:03) trapsize 794
+\i (00:00:04) zoom in 1 
+\i (00:00:04) setwindow pcb
+\i (00:00:04) zoom in -36.54 -6.55
+\i (00:00:04) trapsize 397
+\i (00:00:04) zoom out 1 
+\i (00:00:04) setwindow pcb
+\i (00:00:04) zoom out -19.87 -7.35
+\i (00:00:04) trapsize 794
+\i (00:00:05) exit 
+\t (00:00:06)     Journal end - Thu Apr 24 16:04:11 2025
